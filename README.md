@@ -33,23 +33,28 @@
 
 ---
 
+
 ## ⚔️ II. THE DIGITAL ARMORY
 
-### Programming & Development
-
-![C](https://img.shields.io/badge/C-7C3AED?style=for-the-badge&logo=c&logoColor=white)
+### 🩸 Core Arsenal
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-6D28D9?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-B91C1C?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-2563EB?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-854D0E?style=for-the-badge&logo=javascript&logoColor=white)
 
-### Development Equipment
-
+### 🛠️ Engineering Equipment
 ![Git](https://img.shields.io/badge/Git-B91C1C?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-1D4ED8?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-292524?style=for-the-badge&logo=ollama&logoColor=white)
 ![PySide6](https://img.shields.io/badge/PySide6-15803D?style=for-the-badge&logo=qt&logoColor=white)
+
+### 🔮 Currently Exploring
+- Data Structures & Algorithms
+- Generative AI
+- Software Development
+- Building practical applications
 
 ---
 
